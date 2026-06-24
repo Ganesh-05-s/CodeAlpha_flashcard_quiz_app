@@ -1,0 +1,46 @@
+{
+  "project_info": {
+    "project_number": "227660427814",
+    "project_id": "flashcard-quiz-app-8f504",
+    "storage_bucket": "flashcard-quiz-app-8f504.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:227660427814:android:2317ded98cd41787f82ce7",
+        "android_client_info": {
+          "package_name": "com.flashmaster.flash_master"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "227660427814-sdibb1nlnibbhrc034jcf9j0hcnpgfcv.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDfOxRxFqqKvRayEE1UvYIv9dYRcVuA0UE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "227660427814-sdibb1nlnibbhrc034jcf9j0hcnpgfcv.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "227660427814-6lrn0mg334j5roc8rbhb9v9nhke6vvrc.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.flashmaster.flashMaster"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
